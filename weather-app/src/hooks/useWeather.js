@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { fetchCurrentWeather, fetchForecast } from "../utils/api";
+import { fetchCurrentWeather, fetchForecast } from "../utilis/api";
+
 
 export const useWeather = () => {
   const [weather, setWeather] = useState(null);
